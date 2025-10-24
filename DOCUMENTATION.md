@@ -1,7 +1,7 @@
 # Daily Log - macOS Workspace Automation
 
 **Datum:** 24. Oktober 2025  
-**Autor:** Steven  
+**Autor:** Steven Noack
 **Thema:** Automatisches Starten und Positionieren von Programmen auf macOS
 
 🚀 **[Download komplettes Repository auf GitHub](https://github.com/stevennoack/macos-workspace-automation)** ⭐ Gib dem Projekt einen Star!
